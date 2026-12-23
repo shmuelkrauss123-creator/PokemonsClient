@@ -39,9 +39,9 @@ function searchPokemon() {
 }
 function displayPokemon(pokemon) {
     console.log("Type:", pokemon.types[0].type.name);
-
+    const type = pokemon.types[0].type.name;
     pokemonList.innerHTML = `
-        <div class="card">
+        <div class="card ${type}">
 
             <h2>${pokemon.name}</h2>
 
@@ -54,7 +54,7 @@ function displayPokemon(pokemon) {
 
             <p>Weight: ${pokemon.weight / 10} kg</p>
 
-            <p>Type: ${pokemon.types[0].type.name}</p>
+            <p>Type: ${type}</p>
 
         </div>
     `;

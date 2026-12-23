@@ -38,3 +38,22 @@ button:hover {
 .card h2 {
     text-transform: capitalize;
 }
+
+.card.fire { background-color: #f8b88b; }
+.card.water { background-color: #a4c8f0; }
+.card.grass { background-color: #a8e6a3; }
+.card.electric { background-color: #fce588; }
+.card.ice { background-color: #b8f2f2; }
+.card.fighting { background-color: #e09f95; }
+.card.poison { background-color: #d4a6e0; }
+.card.ground { background-color: #e6cfa3; }
+.card.flying { background-color: #c8d6f5; }
+.card.psychic { background-color: #f7b2c4; }
+.card.bug { background-color: #c9d98c; }
+.card.rock { background-color: #d1c4a5; }
+.card.ghost { background-color: #b5a6cc; }
+.card.dragon { background-color: #b0a3f5; }
+.card.dark { background-color: #a89f96; color: white; }
+.card.steel { background-color: #d0d6e0; }
+.card.fairy { background-color: #f5cce0; }
+.card.normal { background-color: #e0e0d1; }
