@@ -38,6 +38,7 @@ function searchPokemon() {
     });
 }
 function displayPokemon(pokemon) {
+    console.log("Type:", pokemon.types[0].type.name);
 
     pokemonList.innerHTML = `
         <div class="card">
